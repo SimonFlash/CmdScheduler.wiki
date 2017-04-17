@@ -35,26 +35,26 @@ Current to Version 1.1.0
 
 ***
 
-## Command Shorthand
-CmdCalendar contains a variety of command aliases to make it easier to quickly edit tasks in game. Though these are meant to make using the plugin easier, it also opens up doors for issues from a mistype (which is why debug commands do not have a shorthand). Use the aliases you feel comfortable with!
+## Shorthand Notation
+CmdCalendar contains a variety of aliases to make it easier to quickly edit tasks in game. Though these are meant to make using the plugin easier, it also opens up doors for issues from a mistype (which is why debug commands do not have a shorthand). Use the aliases you feel comfortable with!
 
-`/CmdCalendar`, `/CmdCal`, `/cc`
-`CreateTask`, `Create`, `ct`
-`DeleteTask`, `Delete`, `dt`
-`EditTask`, `Edit`, `et`
-`ShowTask`, `Show`, `st`
-`StartTask`, `Start`, `on`
-`StopTask`, `Stop`, `off`
-`TaskList`, `Tasks`, `tl`
+`/CmdCalendar`, `/CmdCal`, `/cc`  
+`CreateTask`, `Create`, `ct`  
+`DeleteTask`, `Delete`, `dt`  
+`EditTask`, `Edit`, `et`  
+`ShowTask`, `Show`, `st`  
+`StartTask`, `Start`, `on`  
+`StopTask`, `Stop`, `off`  
+`TaskList`, `Tasks`, `tl`  
 
-Additionally, task variables also have shorthand notations.
+Additionally, task variables also have shorthand aliases.
 
-`Command`, `Cmd`, `c`
-`Description`, `Desc`, `d`
-`Interval`, `Int`, `i`
-`Name`, `n`
-`Schedule`, `Sched`, `s` (This is the task `Schedule`)
-`Scheduler`, `Sched`, `s` (This is the task `Type`)
+`Command`, `Cmd`, `c`  
+`Description`, `Desc`, `d`  
+`Interval`, `Int`, `i`  
+`Name`, `n`  
+`Schedule`, `Sched`, `s` (This is the task `Schedule`)  
+`Scheduler`, `Sched`, `s` (This is the task `Type`)  
 
 ***
 
